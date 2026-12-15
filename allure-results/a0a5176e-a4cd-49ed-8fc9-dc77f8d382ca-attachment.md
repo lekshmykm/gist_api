@@ -1,0 +1,378 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - article [ref=e5]:
+      - generic [ref=e7] [cursor=pointer]: 10% auf jedes Fotobuch und Fotogeschenk ab dem zweiten Artikel
+      - generic [ref=e8] [cursor=pointer]: close
+    - banner [ref=e9]:
+      - generic [ref=e10]:
+        - strong [ref=e12]:
+          - link "die kartenmacherei GmbH" [ref=e13] [cursor=pointer]:
+            - /url: https://www.kartenmacherei.de/
+        - generic [ref=e14]:
+          - link "Magazin" [ref=e15] [cursor=pointer]:
+            - /url: https://www.kartenmacherei.de/magazin/
+          - generic [ref=e16]:
+            - paragraph [ref=e18]: Bewertung
+            - generic [ref=e20]: 4.9/5
+          - list [ref=e21]:
+            - listitem [ref=e22]:
+              - link "Service" [ref=e23] [cursor=pointer]:
+                - /url: https://faq.kartenmacherei.de/de/articles/1122-kundenservice-kontaktieren
+      - navigation [ref=e24]:
+        - generic [ref=e25]:
+          - list [ref=e26]:
+            - listitem [ref=e27]:
+              - generic [ref=e28]: Hochzeit
+            - listitem [ref=e29]:
+              - generic [ref=e30]: Fotobuch
+            - listitem [ref=e31]:
+              - generic [ref=e32]: Kalender
+            - listitem [ref=e33]:
+              - generic [ref=e34]: Geburt
+            - listitem [ref=e35]:
+              - generic [ref=e36]: Geburtstag
+            - listitem [ref=e37]:
+              - generic [ref=e38]: Fotogeschenke
+            - listitem [ref=e39]:
+              - generic [ref=e40]: Anlässe
+            - listitem [ref=e41]:
+              - generic [ref=e42]: Extras
+          - list [ref=e43]:
+            - listitem [ref=e44]:
+              - link [ref=e45] [cursor=pointer]:
+                - /url: https://www.kartenmacherei.de/customer/account/login/
+            - listitem [ref=e46]:
+              - link [ref=e47] [cursor=pointer]:
+                - /url: https://www.kartenmacherei.de/wishlist/
+            - listitem [ref=e49]:
+              - link [ref=e50] [cursor=pointer]:
+                - /url: https://www.kartenmacherei.de/checkout/cart/
+    - generic [ref=e52]:
+      - generic [ref=e54]:
+        - generic [ref=e56]:
+          - generic [ref=e58] [cursor=pointer]:
+            - img "Hochzeitskarten" [ref=e60]
+            - generic [ref=e62]:
+              - link "Hochzeitseinladungen" [ref=e64]:
+                - /url: /hochzeitskarten/hochzeitseinladungen.html
+              - generic [ref=e65]: Jetzt entdecken
+          - generic [ref=e67] [cursor=pointer]:
+            - img "Fotobuch als Jahresrückblick" [ref=e69]
+            - generic [ref=e71]:
+              - link "Fotobuch als Jahresrückblick" [ref=e73]:
+                - /url: /fotoprodukte/fotobuecher.html
+              - generic [ref=e74]: Jetzt entdecken
+        - img "Geburtstagskarten" [ref=e78] [cursor=pointer]
+        - article [ref=e79]:
+          - heading "Karten & Fotoprodukte selbst gestalten" [level=1] [ref=e80]
+          - paragraph [ref=e82]: Top Kategorien im Überblick
+        - generic [ref=e84]:
+          - generic [ref=e86] [cursor=pointer]:
+            - img "Fotokalender" [ref=e88]
+            - generic [ref=e89]:
+              - heading "Fotokalender" [level=2] [ref=e90]:
+                - link "Fotokalender" [ref=e91]:
+                  - /url: /fotokalender.html
+              - generic [ref=e92]: Alle ansehen
+          - generic [ref=e94] [cursor=pointer]:
+            - img "Hochzeitskarten" [ref=e96]
+            - generic [ref=e97]:
+              - heading "Hochzeitskarten" [level=2] [ref=e98]:
+                - link "Hochzeitskarten" [ref=e99]:
+                  - /url: /hochzeitskarten/hochzeitseinladungen.html
+              - generic [ref=e100]: Alle ansehen
+          - generic [ref=e102] [cursor=pointer]:
+            - img "Save-the-Date-Karten" [ref=e104]
+            - generic [ref=e105]:
+              - link "Save-the-Date-Karten" [ref=e107]:
+                - /url: /hochzeitskarten/save-the-date-karten.html?page=3
+              - generic [ref=e108]: Alle ansehen
+          - generic [ref=e110] [cursor=pointer]:
+            - img "Dankeskarten Hochzeit" [ref=e112]
+            - generic [ref=e113]:
+              - heading "Dankeskarten Hochzeit" [level=2] [ref=e114]:
+                - link "Dankeskarten Hochzeit" [ref=e115]:
+                  - /url: /hochzeitskarten/danksagungskarten-hochzeit.html
+              - generic [ref=e116]: Alle ansehen
+        - generic [ref=e118]:
+          - generic [ref=e120] [cursor=pointer]:
+            - img "Hochzeitsextras" [ref=e122]
+            - generic [ref=e123]:
+              - heading "Hochzeitsextras" [level=2] [ref=e124]:
+                - link "Hochzeitsextras" [ref=e125]:
+                  - /url: /hochzeitskarten/hochzeitsextras.html
+              - generic [ref=e126]: Alle ansehen
+          - generic [ref=e128] [cursor=pointer]:
+            - img "Fotobuch Stoffeinband" [ref=e130]
+            - generic [ref=e131]:
+              - heading "Fotobuch Stoffeinband" [level=2] [ref=e132]:
+                - link "Fotobuch Stoffeinband" [ref=e133]:
+                  - /url: /fotoprodukte/fotobuecher/fotobuch-mit-stoffeinband.html
+              - generic [ref=e134]: Alle ansehen
+          - generic [ref=e136] [cursor=pointer]:
+            - img "Fotobuch Softcover" [ref=e138]
+            - generic [ref=e139]:
+              - heading "Fotobuch Softcover" [level=2] [ref=e140]:
+                - link "Fotobuch Softcover" [ref=e141]:
+                  - /url: /fotoprodukte/fotobuecher/alle-fotobuecher/softcover.html
+              - generic [ref=e142]: Alle ansehen
+          - generic [ref=e144] [cursor=pointer]:
+            - img "Fotobuch Hardcover" [ref=e146]
+            - generic [ref=e147]:
+              - heading "Fotobuch Hardcover" [level=2] [ref=e148]:
+                - link "Fotobuch Hardcover" [ref=e149]:
+                  - /url: /fotoprodukte/fotobuecher/alle-fotobuecher/hardcover.html
+              - generic [ref=e150]: Alle ansehen
+        - generic [ref=e152]:
+          - generic [ref=e154] [cursor=pointer]:
+            - img "Layflat Fotobuch" [ref=e156]
+            - generic [ref=e157]:
+              - link "Layflat Fotobuch" [ref=e159]:
+                - /url: /fotoprodukte/fotobuecher/alle-fotobuecher/layflat.html
+              - generic [ref=e160]: Alle ansehen
+          - generic [ref=e164] [cursor=pointer]:
+            - link "Cam Cam Copenhagen" [ref=e166]:
+              - /url: /geburt-karten/kooperationen/cam-cam-copenhagen.html
+            - generic [ref=e167]: Geburtskarten
+            - generic [ref=e168]: Alle ansehen
+          - generic [ref=e172] [cursor=pointer]:
+            - heading "Geburtskarten" [level=2] [ref=e173]:
+              - link "Geburtskarten" [ref=e174]:
+                - /url: /geburt-karten/geburtskarten.html
+            - generic [ref=e175]: Alle ansehen
+          - generic [ref=e179] [cursor=pointer]:
+            - heading "Konfirmation" [level=2] [ref=e180]:
+              - link "Konfirmation" [ref=e181]:
+                - /url: /anlaesse/konfirmationskarten.html
+            - generic [ref=e182]: Alle ansehen
+      - generic [ref=e186]:
+        - generic [ref=e188]:
+          - generic [ref=e190]:
+            - generic [ref=e192]: Einzigartige Designs
+            - generic [ref=e193]: Unser professionelles Designteam trägt mit einem ganz eigenen und authentischen Stil dazu bei, dass jede und jeder ein Lieblingsdesign findet.
+          - generic [ref=e195]:
+            - generic [ref=e197]: Mit 4,9 von 5 Sternen bewertet
+            - generic [ref=e198]: "Begeisterung auf der ganzen Linie: Mit unseren Produkten und unserem Service sind unsere Kundinnen und Kunden äußerst zufrieden."
+          - generic [ref=e200]:
+            - generic [ref=e202]: Eigene Druckereien
+            - paragraph [ref=e204]: Höchste Qualität liegt uns am Herzen. Wir fertigen alle unsere Produkte in unseren eigenen Druckereien in Frankreich und Deutschland.
+          - generic [ref=e206]:
+            - generic [ref=e208]: Persönlicher Kundenservice
+            - paragraph [ref=e210]: "Hier helfen dir echte Menschen: Wir sind gern für deine Fragen, Anliegen und Wünsche da."
+        - generic [ref=e211]:
+          - img "Karten selbst gestalten und drucken lassen" [ref=e212]
+          - generic [ref=e217]:
+            - heading "Karten selbst gestalten und drucken lassen" [level=2] [ref=e218]
+            - generic [ref=e219]: "In der heutigen Zeit ist eine Nachricht per Handy schnell verschickt, und ebenso schnell wieder vergessen. Einen bleibenden Eindruck und lang anhaltende Freude bereiten Sie dagegen mit Karten. Zum Gestalten dieser stehen Ihnen bei der kartenmacherei alle Möglichkeiten zur Verfügung. Werden Sie kreativ: Besonders Fotokarten, von denen Sie dem Empfänger jederzeit entgegenlächeln, werden immer beliebter. Senden Sie persönliche Grüße an Ihre Lieben mit wunderschönen Karten zum selbst gestalten. Unsere zahlreichen Motive für alle Anlässe helfen Ihnen schöne Karten zu erstellen und zu drucken. Bei der kartenmacherei finden Sie passende Glückwunschkarten und ansprechende Grußkarten für jeden Meilenstein im Leben."
+        - generic [ref=e220]:
+          - img "Individuelle Fotokarten online gestalten" [ref=e221]
+          - generic [ref=e226]:
+            - heading "Individuelle Fotokarten online gestalten" [level=2] [ref=e227]
+            - generic [ref=e228]: Bei der kartenmacherei können Sie die für Ihre Worte passenden Karten selber gestalten. Die Designs unserer Grußkarten reichen von romantisch-verspielt bis modern, und decken alle wichtigen Ereignisse und Anlässe ab. Die Karten können, bevor Sie sie drucken lassen, natürlich individuell angepasst und mit Ihren Worten und Glückwünschen versehen werden. Da ein Lächeln auf der ganzen Welt verstanden wird, ziehen es viele unserer Kunden vor, auf ihre Karten oder Klappkarten ein Foto drucken zu lassen. Sie suchen nach einer passenden Karte für eine Feier oder wollen eine schöne Fotokarte selbst gestalten? Lassen Sie sich von unseren vielseitigen Vorschlägen inspirieren!
+        - generic [ref=e229]:
+          - 'img "Der Weg zur perfekten Fotokarte: so geht’s!" [ref=e230]'
+          - generic [ref=e235]:
+            - 'heading "Der Weg zur perfekten Fotokarte: so geht’s!" [level=2] [ref=e236]'
+            - generic [ref=e237]: "Fotokarten sind beliebt, sie sind persönlich und strahlen das aus, was manchmal einfach nicht in Worte zu fassen ist. Doch wie gestalte ich eine Fotokarte? Bei uns geht das ganz einfach – Sie benötigen keine Vorkenntnisse oder spezielle Programme. Wir bieten Ihnen auf unserer Webseite alles, was Sie brauchen, um ansprechende Fotokarten selbst zu gestalten. In einfachen Worten: bei uns wählen Sie nur das Design, laden ein Foto hoch und verfassen einen kurzen Text für Ihre Fotokarten. Das Drucken übernehmen wir für Sie und liefern Ihnen die fertigen Karten im Handumdrehen nach Hause."
+        - generic [ref=e238]:
+          - img "Ihre persönliche Fotokarte drucken lassen" [ref=e239]
+          - generic [ref=e244]:
+            - heading "Ihre persönliche Fotokarte drucken lassen" [level=2] [ref=e245]
+            - generic [ref=e246]: "Ob Glückwunschkarten zum ganz besonderen Jubiläum, oder Einladungen zu einem fröhlichen Fest: Fotokarten, die Sie selbst gestalten können, sind in jedem Briefkasten gern gesehen. Sie sind eine Freude zu öffnen, und auch Sie werden viel Spaß beim Erstellen der Karten haben. Die Schritte sind leicht auszuführen und setzen weder Vorkenntnisse, noch teure Grafikprogramme voraus. Alles, was Sie zum Erstellen der Fotokarten benötigen, finden Sie bei uns. Probieren Sie es aus: wenn Sie erst einmal eine edle Fotokarte der kartenmacherei in der Hand gehalten haben, wird Sie deren Qualität überzeugen. Sollten Sie beim Fotokarten Erstellen einmal nicht weiterkommen, helfen wir Ihnen gern mit Ihrer Frage. Die kartenmacherei wünscht Ihnen viel Spaß beim Gestalten Ihrer Karten!"
+        - generic [ref=e247]:
+          - img "Fotobuch erstellen für Anfänger" [ref=e248]
+          - generic [ref=e253]:
+            - heading "Ihr Fotobuch voller Lieblingsmomente" [level=2] [ref=e254]
+            - paragraph [ref=e256]: Ein Fotobuch ist mehr als Seiten voller Bilder – es ist Ihr ganz persönliches Stück Erinnerung. Ob Familienurlaub, Kindergeburtstag oder Hochzeit – all die kleinen und großen Augenblicke, die Ihr Leben schön machen, verdienen einen besonderen Platz. Wählen Sie aus vielen Designs, Formaten und Layouts das, was zu Ihnen und Ihrer Geschichte passt. So werden aus digitalen Fotos echte Erinnerungen, die Sie immer wieder in die Hand nehmen können. Beginnen Sie jetzt mit der Gestaltung Ihres Fotobuchs – und halten Sie Ihre schönsten Momente für immer fest!
+        - generic [ref=e257]:
+          - generic [ref=e258]: Sie haben Fragen?
+          - list [ref=e259]:
+            - listitem [ref=e260]:
+              - generic [ref=e261] [cursor=pointer]: Welche Vorteile bietet die kartenmacherei?
+              - list [ref=e264]:
+                - listitem [ref=e265]:
+                  - paragraph [ref=e266]: "Bei der kartenmacherei profitieren Sie gleich von mehreren Vorteilen:"
+                - listitem [ref=e267]:
+                  - paragraph [ref=e268]: Liebevolle, einzigartige Designs in großer Auswahl
+                - listitem [ref=e269]:
+                  - paragraph [ref=e270]: Einfache Gestaltung online ohne Vorkenntnisse
+                - listitem [ref=e271]:
+                  - paragraph [ref=e272]: "Herausragende Qualität: Eine Karte verschicken Sie meist zu einem besonderen Anlass – deshalb stellen wir höchste Ansprüche an unsere Produktqualität!"
+                - listitem [ref=e273]:
+                  - paragraph [ref=e274]: "Exzellenter Service: Wir sind jederzeit für Sie da, per Telefon oder E-Mail."
+                - listitem [ref=e275]:
+                  - paragraph [ref=e276]: "Kostenloses Lektorat: Bevor wir Ihre Karten drucken, prüfen wir sie noch einmal."
+                - listitem [ref=e277]:
+                  - paragraph [ref=e278]: Bequeme Bezahlung online oder auf Rechnung
+                - listitem [ref=e279]:
+                  - paragraph [ref=e280]: "Schnelle Lieferung: Wir versenden Ihre Bestellung innerhalb von 1-3 Werktagen, bei Expressversand noch am selben Tag (falls produktionsbedingt möglich)"
+            - listitem [ref=e282]:
+              - generic [ref=e283] [cursor=pointer]: Kann ich bei der kartenmacherei Karten online gestalten?
+              - paragraph [ref=e285]: Ja – Sie können Ihre Karten ganz individuell mit Ihren eigenen Fotos und Texten online selbst gestalten. Sie brauchen dazu weder Vorkenntnisse noch Grafikprogramme, sondern können Ihr Layout direkt in unserem Konfigurator bearbeiten.
+            - listitem [ref=e287]:
+              - generic [ref=e288] [cursor=pointer]: Wie kann ich bei der kartenmacherei Karten selbst gestalten?
+              - paragraph [ref=e290]: "Die Gestaltung ist sehr einfach: Sie suchen Ihr Lieblingsdesign und die gewünschten Optionen aus und gelangen per Klick zu unserem intuitiv bedienbaren Konfigurator. Mit diesem Gestaltungstool setzen Sie mit wenigen Klicks Ihre eigenen Texte und Bilder ins Layout Ihrer Karte ein. Sie können Schriften und deren Farbe nach Wunsch ändern und Ihre Fotos mit Filtern bearbeiten."
+            - listitem [ref=e292]:
+              - generic [ref=e293] [cursor=pointer]: Was muss ich beachten, um bei der kartenmacherei Karten drucken zu lassen?
+              - paragraph [ref=e295]: Sie brauchen nur einen Internetzugang und eine E-Mail-Adresse – und natürlich ein passendes Gerät, um Ihre Karten online zu gestalten. Das kann ein Computer, ein Tablet oder ein Smartphone sein. Falls Sie Ihre Karten mit eigenen Fotos bedrucken lassen möchten, werden die Bilder über Ihr Gerät hochgeladen. Sie müssen also entweder dort gespeichert sein oder in einer Cloud, auf die Sie Zugriff haben.
+            - listitem [ref=e297]:
+              - generic [ref=e298] [cursor=pointer]: Wann werden meine selbst gestalteten Karten geliefert?
+              - paragraph [ref=e300]: "Schließen Sie Ihre Bestellung an einem Werktag (Mo-Fr) vor 10 Uhr ab, drucken und verschicken wir Ihre selbst gestalteten Karten bei Standardversand in der Regel am nächsten Werktag. Falls Sie Extras für Ihre Karte gewählt haben, wie z. B. Kraftpapier, Veredelungen oder Stanzungen, verlängert sich die Produktionszeit. Die voraussichtliche Lieferzeit zeigen wir Ihnen auf der Produktseite an. In der Vorweihnachtszeit sollten Sie mehr Zeit einplanen und sehr rechtzeitig bestellen. Falls es einmal besonders schnell gehen muss, wählen Sie am besten unseren Expressversand: Erreicht uns Ihre Bestellung an einem Werktag vor 10 Uhr, drucken und versenden wir Ihre Karten noch am selben Tag, sofern es produktionstechnisch für Ihr Produkt möglich ist."
+            - listitem [ref=e302]:
+              - generic [ref=e303] [cursor=pointer]: Kann ich bei der kartenmacherei Fotobücher online gestalten?
+              - paragraph [ref=e305]: Ja, Sie können Ihr Fotobuch ganz bequem online gestalten. Unser intuitiver Gestaltungseditor führt Sie Schritt für Schritt durch den Prozess – von der Auswahl des Formats bis zur Platzierung Ihrer Fotos.
+            - listitem [ref=e307]:
+              - generic [ref=e308] [cursor=pointer]: Wie kann ich mein Fotobuch bei der kartenmacherei selbst gestalten?
+              - paragraph [ref=e310]: Wählen Sie zuerst das Design, das am besten zu Ihrem Stil und Anlass passt – ob modern, klassisch oder verspielt. Anschließend laden Sie Ihre Lieblingsfotos hoch und füllen die Seiten Schritt für Schritt mit Leben. Sie können Texte hinzufügen, Layouts anpassen und Farben wählen, die Ihre Erinnerungen perfekt unterstreichen. So entsteht mit jedem Klick ein Fotobuch, das Ihre Geschichte erzählt – persönlich, liebevoll und ganz einzigartig.
+    - generic [ref=e312]:
+      - generic [ref=e313]:
+        - generic [ref=e314]:
+          - generic [ref=e315]: 4.9/5
+          - generic [ref=e316]: aus 171754 Bewertungen
+        - link "Alle Bewertungen lesen" [ref=e317] [cursor=pointer]:
+          - /url: https://www.kartenmacherei.de/kundenmeinungen/
+      - generic [ref=e319]:
+        - generic [ref=e320]:
+          - generic [ref=e321]:
+            - list [ref=e322]:
+              - listitem [ref=e323]
+              - listitem [ref=e324]
+              - listitem [ref=e325]
+              - listitem [ref=e326]
+              - listitem [ref=e327]
+            - emphasis [ref=e328]: 17.12.2025
+          - paragraph [ref=e329]: Haben kurzfristig (da die Fotos vom Fotografen so lange gebraucht haben) Weihnachtskarten bestellt. Online...
+        - generic [ref=e330]:
+          - generic [ref=e331]:
+            - list [ref=e332]:
+              - listitem [ref=e333]
+              - listitem [ref=e334]
+              - listitem [ref=e335]
+              - listitem [ref=e336]
+              - listitem [ref=e337]
+            - emphasis [ref=e338]: 16.12.2025
+          - paragraph [ref=e339]: Für die &quot;kartenmacherei&quot; habe ich mich entschieden, weil sie die besten Bewertungen haben. Ich...
+    - contentinfo [ref=e340]:
+      - generic [ref=e341]:
+        - strong [ref=e342]:
+          - link "die kartenmacherei GmbH" [ref=e343] [cursor=pointer]:
+            - /url: https://www.kartenmacherei.de/
+        - generic [ref=e344]:
+          - generic [ref=e345]:
+            - generic [ref=e346]: Über uns
+            - list [ref=e347]:
+              - listitem [ref=e348]:
+                - link "Warum wir anders sind" [ref=e349] [cursor=pointer]:
+                  - /url: https://www.kartenmacherei.de/wir_sind_anders/
+              - listitem [ref=e350]:
+                - generic [ref=e351] [cursor=pointer]: Fragen & Antworten
+              - listitem [ref=e352]:
+                - link "Fototipps" [ref=e353] [cursor=pointer]:
+                  - /url: https://faq.kartenmacherei.de/de/articles/1443-unsere-tipps-fuer-schoene-fotos
+              - listitem [ref=e354]:
+                - link "Karriere" [ref=e355] [cursor=pointer]:
+                  - /url: https://www.celebrate.company/kartenmacherei
+              - listitem [ref=e356]:
+                - link "Partnerprogramm" [ref=e357] [cursor=pointer]:
+                  - /url: https://www.kartenmacherei.de/partnerprogramm/
+              - listitem [ref=e358]:
+                - link "Pressekontakt" [ref=e359] [cursor=pointer]:
+                  - /url: https://www.kartenmacherei.de/presse/
+              - listitem [ref=e360]:
+                - link "Fotografen Aktion" [ref=e361] [cursor=pointer]:
+                  - /url: https://www.kartenmacherei.de/fotografen/
+          - generic [ref=e362]:
+            - generic [ref=e363]: Hilfe & Information
+            - list [ref=e364]:
+              - listitem [ref=e365]:
+                - generic [ref=e366] [cursor=pointer]: Bestellstatus
+              - listitem [ref=e367]:
+                - link "Lieferung" [ref=e368] [cursor=pointer]:
+                  - /url: https://faq.kartenmacherei.de/de/articles/676-wie-lang-sind-die-lieferzeiten
+              - listitem [ref=e369]:
+                - link "Kartenmacherei Bewertungen" [ref=e370] [cursor=pointer]:
+                  - /url: https://www.ekomi.de/bewertungen-die-kartenmacherei.html
+          - generic [ref=e371]:
+            - generic [ref=e372]: Land
+            - list [ref=e373]:
+              - listitem [ref=e374]:
+                - link "Österreich" [ref=e375] [cursor=pointer]:
+                  - /url: https://www.kartenmacherei.at
+              - listitem [ref=e376]:
+                - link "Schweiz" [ref=e377] [cursor=pointer]:
+                  - /url: https://www.kartenmacherei.ch
+              - listitem [ref=e378]:
+                - link "Frankreich" [ref=e379] [cursor=pointer]:
+                  - /url: https://www.faireparterie.fr/
+        - generic [ref=e381]:
+          - generic [ref=e382]:
+            - generic [ref=e383]: Unsere Bezahlarten
+            - list [ref=e384]:
+              - listitem [ref=e385]: visa
+              - listitem [ref=e386]: mastercard
+              - listitem [ref=e387]: paypal
+              - listitem [ref=e388]: auf Rechnung
+              - listitem [ref=e389]: SOFORT
+              - listitem [ref=e390]: ssl
+          - generic [ref=e391]:
+            - generic [ref=e392]: Mehr Inspiration
+            - list [ref=e393]:
+              - listitem [ref=e394]:
+                - link "facebook":
+                  - /url: https://www.facebook.com/kartenmacherei/
+              - listitem [ref=e395]:
+                - link "instagram":
+                  - /url: https://www.instagram.com/kartenmacherei/
+              - listitem [ref=e396]:
+                - link "pinterest":
+                  - /url: https://www.pinterest.com/kartenmacherei/
+              - listitem [ref=e397]:
+                - link "xing":
+                  - /url: https://www.xing.com/companies/diekartenmachereigmbh
+              - listitem [ref=e398]:
+                - link "linkedin":
+                  - /url: https://www.linkedin.com/company/die-kartenmacherei
+              - listitem [ref=e399]:
+                - link "magazin":
+                  - /url: https://www.kartenmacherei.de/magazin/
+    - generic [ref=e401]:
+      - generic [ref=e402]: 2026 © Kartenmacherei. All rights reserved.
+      - list [ref=e403]:
+        - listitem [ref=e404]:
+          - link "AGB" [ref=e405] [cursor=pointer]:
+            - /url: https://www.kartenmacherei.de/agb/
+        - listitem [ref=e406]:
+          - link "Datenschutz" [ref=e407] [cursor=pointer]:
+            - /url: https://www.kartenmacherei.de/datenschutz/
+        - listitem [ref=e408]:
+          - button "Cookie-Einstellungen" [ref=e409] [cursor=pointer]
+        - listitem [ref=e410]:
+          - link "Impressum" [ref=e411] [cursor=pointer]:
+            - /url: https://www.kartenmacherei.de/impressum/
+  - generic:
+    - link:
+      - /url: "#"
+  - region "Cookie-Banner" [ref=e412]:
+    - dialog "Datenschutz" [ref=e413]:
+      - generic [ref=e414]:
+        - generic [ref=e416]:
+          - text: Wir nutzen Cookies und andere Technologien, um Inhalte und Anzeigen zu personalisieren, unsere Seiten sicher und zuverlässig bereitzustellen, die Performance zu zurüfen, zu Werbezwecken sowie um Ihre Nutzererfahrung auf unseren und Drittseiten zu verbessern. Hierfür nutzen wir Informationen, einschließlich Daten zur Nutzung der Seiten sowie zu Endgeräten.
+          - text: Mit Klick auf „Ok” stimmen Sie der Verwendung von Cookies und anderen Technologien zur Verarbeitung Ihrer Daten zu, einschließlich der Übermittlung an unsere Marketingpartner (Dritte), wie z.B.
+          - link "Google" [ref=e417] [cursor=pointer]:
+            - /url: https://business.safety.google/privacy/
+          - text: ". Wenn Sie damit nicht einverstanden sind, verwenden wir ausschließlich technisch notwendige Cookies und Technologien, die für den Betrieb der Seite (z. B. Merkzettel, Warenkorb, Produktlisten) sowie für die Verwaltung Ihrer Einwilligung erforderlich sind. Ihre Einwilligung können Sie jederzeit im Footer-Bereich widerrufen. Details finden Sie in unserer:"
+          - link "Weitere Informationen zum Datenschutz, wird in neuer registerkarte geöffnet" [ref=e418] [cursor=pointer]:
+            - /url: https://www.kartenmacherei.de/datenschutz/
+            - text: Datenschutzerklärung.
+        - generic [ref=e420]:
+          - generic [ref=e421]:
+            - button "opt. Cookies ablehnen" [ref=e422] [cursor=pointer]
+            - button "Ok" [active] [ref=e423] [cursor=pointer]
+          - button "Konfigurieren" [ref=e424] [cursor=pointer]
+  - iframe [ref=e425]:
+    - button "Open chat" [ref=f3e2] [cursor=pointer]:
+      - img [ref=f3e4]
+```

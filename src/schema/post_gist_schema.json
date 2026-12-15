@@ -1,0 +1,60 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "Create Gist Response (Contract)",
+    "type": "object",
+    "required": [
+      "id",
+      "node_id",
+      "url",
+      "html_url",
+      "files",
+      "public",
+      "created_at",
+      "updated_at"
+    ],
+    "properties": {
+      "id": {
+        "type": "string"
+      },
+      "node_id": {
+        "type": "string"
+      },
+      "url": {
+        "type": "string",
+        "format": "uri"
+      },
+      "html_url": {
+        "type": "string",
+        "format": "uri"
+      },
+      "public": {
+        "type": "boolean"
+      },
+      "files": {
+        "type": "object",
+        "minProperties": 1,
+        "additionalProperties": {
+          "type": "object",
+          "required": ["filename"],
+          "properties": {
+            "filename": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": true
+        }
+      },
+      "created_at": {
+        "type": "string",
+        "format": "date-time"
+      },
+      "updated_at": {
+        "type": "string",
+        "format": "date-time"
+      },
+      "description": {
+        "type": ["string", "null"]
+      }
+    },
+    "additionalProperties": true
+  }

@@ -1,0 +1,7 @@
+Logout skipped: locator.click: Test ended.
+Call log:
+  - waiting for locator('button[aria-label="View profile and more"]')
+    - waiting for" https://www.google.com/search?q=080920&oq=080920&gs_lcrp=EgZjaHJvbWUyBggAEEUYOdIBBzI1MGowajSoAgCwAgA&sourceid=chrome&ie=UTF-8&sei=ouaAaejBLLaVxc8PsfjmuQ4" navigation to finish...
+    - navigated to "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3D080920%26oq%3D080920%26gs_lcrp%3DEgZjaHJvbWUyBggAEEUYOdIBBzI1MGowajSoAgCwAgA%26sourceid%3Dchrome%26ie%3DUTF-8%26sei%3Do…"
+
+    at Object.loginPage (/Users/arunprakash/gistautomation_playwright/src/utils/fixtures.ts:35:82)

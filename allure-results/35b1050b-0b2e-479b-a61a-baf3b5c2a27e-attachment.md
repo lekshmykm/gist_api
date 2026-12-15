@@ -1,0 +1,382 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - article [ref=e4]:
+      - generic [ref=e6] [cursor=pointer]: 10% auf jedes Fotobuch und Fotogeschenk ab dem zweiten Artikel
+      - generic [ref=e7] [cursor=pointer]: close
+    - banner [ref=e8]:
+      - generic [ref=e9]:
+        - strong [ref=e11]:
+          - link "die kartenmacherei GmbH" [ref=e12] [cursor=pointer]:
+            - /url: https://www.kartenmacherei.de/
+        - generic [ref=e13]:
+          - link "Magazin" [ref=e14] [cursor=pointer]:
+            - /url: https://www.kartenmacherei.de/magazin/
+          - generic [ref=e15]:
+            - paragraph [ref=e17]: Bewertung
+            - generic [ref=e19]: 4.9/5
+          - list [ref=e20]:
+            - listitem [ref=e21]:
+              - link "Service" [ref=e22] [cursor=pointer]:
+                - /url: https://faq.kartenmacherei.de/de/articles/1122-kundenservice-kontaktieren
+      - navigation [ref=e23]:
+        - generic [ref=e24]:
+          - list [ref=e25]:
+            - listitem [ref=e26]:
+              - generic [ref=e27]: Hochzeit
+            - listitem [ref=e28]:
+              - generic [ref=e29]: Fotobuch
+            - listitem [ref=e30]:
+              - generic [ref=e31]: Kalender
+            - listitem [ref=e32]:
+              - generic [ref=e33]: Geburt
+            - listitem [ref=e34]:
+              - generic [ref=e35]: Geburtstag
+            - listitem [ref=e36]:
+              - generic [ref=e37]: Fotogeschenke
+            - listitem [ref=e38]:
+              - generic [ref=e39]: Anlässe
+            - listitem [ref=e40]:
+              - generic [ref=e41]: Extras
+          - list [ref=e42]:
+            - listitem [ref=e43]:
+              - link [ref=e44] [cursor=pointer]:
+                - /url: https://www.kartenmacherei.de/customer/account/login/
+            - listitem [ref=e45]:
+              - link [ref=e46] [cursor=pointer]:
+                - /url: https://www.kartenmacherei.de/wishlist/
+            - listitem [ref=e48]:
+              - link [ref=e49] [cursor=pointer]:
+                - /url: https://www.kartenmacherei.de/checkout/cart/
+    - generic [ref=e51]:
+      - navigation [ref=e52]:
+        - list [ref=e53]:
+          - listitem [ref=e54]:
+            - link "Kartenmacherei" [ref=e55] [cursor=pointer]:
+              - /url: https://www.kartenmacherei.de
+            - text: "|"
+          - listitem [ref=e56]:
+            - link "Hardcover" [ref=e57] [cursor=pointer]:
+              - /url: https://www.kartenmacherei.de/fotoprodukte/fotobuecher/alle-fotobuecher/hardcover.html
+            - text: "|"
+          - listitem [ref=e58]: Memories
+      - generic [ref=e60]:
+        - generic [ref=e61]:
+          - list [ref=e65]:
+            - listitem [ref=e66] [cursor=pointer]
+            - listitem [ref=e67] [cursor=pointer]
+            - listitem [ref=e68] [cursor=pointer]
+            - listitem [ref=e69] [cursor=pointer]
+            - listitem [ref=e70] [cursor=pointer]
+          - img "Fotobuch Hardcover Memories" [ref=e77]
+        - generic [ref=e78]:
+          - generic [ref=e79]:
+            - heading "Fotobuch Hardcover Memories" [level=1] [ref=e80]:
+              - generic [ref=e81]: Fotobuch Hardcover
+              - generic [ref=e82]: Memories
+            - generic [ref=e83]: ab 29,90 €
+          - generic [ref=e85]:
+            - paragraph [ref=e87]:
+              - text: 29,90 € pro Stück inkl. MwSt., zzgl.
+              - link "Versand" [ref=e88] [cursor=pointer]:
+                - /url: https://faq.kartenmacherei.de/de/articles/676-wie-lang-sind-die-lieferzeiten
+            - generic [ref=e89]:
+              - generic [ref=e90]:
+                - generic [ref=e91]: "Einband:"
+                - generic [ref=e94]:
+                  - strong
+                  - emphasis [ref=e95]: Hardcover matt
+              - generic [ref=e96]:
+                - generic [ref=e97]: "Format:"
+                - generic [ref=e100] [cursor=pointer]:
+                  - strong [ref=e101]: F560
+                  - emphasis [ref=e102]: großes Hochformat (22 x 28,6 cm)
+              - generic [ref=e104]:
+                - generic [ref=e105]: "Farbe:"
+                - list [ref=e106]:
+                  - listitem [ref=e107]:
+                    - generic "weiß" [ref=e108] [cursor=pointer]: weiß
+              - generic [ref=e110]:
+                - generic [ref=e111]: "Veredelung:"
+                - generic [ref=e114] [cursor=pointer]:
+                  - strong
+                  - emphasis [ref=e115]: keine Veredelung
+              - generic [ref=e116]:
+                - generic [ref=e117]: "Papiersorte:"
+                - generic [ref=e120] [cursor=pointer]:
+                  - strong
+                  - emphasis [ref=e121]: Premiumpapier Mattweiß
+              - generic [ref=e122]:
+                - generic [ref=e123]: "Seitenanzahl:"
+                - generic [ref=e126]:
+                  - strong
+                  - emphasis [ref=e127]: ab 24 bis 200 Seiten
+              - generic [ref=e128]:
+                - generic [ref=e129]: "Menge:"
+                - generic [ref=e132] [cursor=pointer]:
+                  - strong
+                  - emphasis [ref=e133]: 1 Stück (29,90 €)
+            - generic [ref=e135] [cursor=pointer]: Jetzt gestalten
+            - generic [ref=e136]:
+              - generic [ref=e139] [cursor=pointer]: Auf den Merkzettel
+              - generic [ref=e142] [cursor=pointer]: Teilen
+            - paragraph [ref=e143]: Bestellen Sie bis morgen 10:00 Uhr und wir verschicken Ihr Paket voraussichtlich Freitag.
+      - generic [ref=e144]:
+        - generic [ref=e146]:
+          - article [ref=e147]:
+            - generic [ref=e148]:
+              - generic [ref=e149]: Kunden gefällt auch
+              - list [ref=e151]:
+                - listitem [ref=e152] [cursor=pointer]:
+                  - link "Die schönsten Momente Fotobuch Hardcover Die schönsten Momente" [ref=e153]:
+                    - /url: https://www.kartenmacherei.de/fotobuch-hardcover-die-schonsten-momente.html
+                    - img "Die schönsten Momente" [ref=e154]
+                    - generic [ref=e155]: Fotobuch Hardcover
+                    - generic [ref=e156]: Die schönsten Momente
+                - listitem [ref=e157] [cursor=pointer]:
+                  - link "Glücksfotos Fotobuch Hardcover Glücksfotos" [ref=e158]:
+                    - /url: https://www.kartenmacherei.de/fotobuch-hardcover-glucksfotos.html?format=F561
+                    - img "Glücksfotos" [ref=e159]
+                    - generic [ref=e160]: Fotobuch Hardcover
+                    - generic [ref=e161]: Glücksfotos
+                - listitem [ref=e162] [cursor=pointer]:
+                  - link "Minimalistic Fotobuch Hardcover Minimalistic" [ref=e163]:
+                    - /url: https://www.kartenmacherei.de/fotobuch-hardcover-minimalistic.html?format=F563&color=C01
+                    - img "Minimalistic" [ref=e164]
+                    - generic [ref=e165]: Fotobuch Hardcover
+                    - generic [ref=e166]: Minimalistic
+                - listitem [ref=e167] [cursor=pointer]:
+                  - link "Take me back Fotobuch Hardcover Take me back" [ref=e168]:
+                    - /url: https://www.kartenmacherei.de/fotobuch-hardcover-take-me-back.html
+                    - img "Take me back" [ref=e169]
+                    - generic [ref=e170]: Fotobuch Hardcover
+                    - generic [ref=e171]: Take me back
+                - listitem [ref=e172] [cursor=pointer]:
+                  - link "Storybook Fotobuch Hardcover Storybook" [ref=e173]:
+                    - /url: https://www.kartenmacherei.de/fotobuch-hardcover-storybook.html?format=F563&color=C01
+                    - img "Storybook" [ref=e174]
+                    - generic [ref=e175]: Fotobuch Hardcover
+                    - generic [ref=e176]: Storybook
+                - listitem [ref=e177] [cursor=pointer]:
+                  - link "Lieblingsmensch Fotobuch Hardcover Lieblingsmensch" [ref=e178]:
+                    - /url: https://www.kartenmacherei.de/fotobuch-hardcover-lieblingsmensch.html
+                    - img "Lieblingsmensch" [ref=e179]
+                    - generic [ref=e180]: Fotobuch Hardcover
+                    - generic [ref=e181]: Lieblingsmensch
+                - listitem [ref=e182] [cursor=pointer]:
+                  - link "Sweet Moments Fotobuch Hardcover Sweet Moments" [ref=e183]:
+                    - /url: https://www.kartenmacherei.de/fotobuch-hardcover-sweet-moments.html?format=F561
+                    - img "Sweet Moments" [ref=e184]
+                    - generic [ref=e185]: Fotobuch Hardcover
+                    - generic [ref=e186]: Sweet Moments
+                - listitem [ref=e187] [cursor=pointer]:
+                  - link "Symbols of Love Fotobuch Hardcover Symbols of Love" [ref=e188]:
+                    - /url: https://www.kartenmacherei.de/fotobuch-hardcover-symbols-of-love.html?format=F563
+                    - img "Symbols of Love" [ref=e189]
+                    - generic [ref=e190]: Fotobuch Hardcover
+                    - generic [ref=e191]: Symbols of Love
+                - listitem [ref=e192] [cursor=pointer]:
+                  - link "Roadtrip Fotobuch Hardcover Roadtrip" [ref=e193]:
+                    - /url: https://www.kartenmacherei.de/fotobuch-hardcover-roadtrip.html?format=F561
+                    - img "Roadtrip" [ref=e194]
+                    - generic [ref=e195]: Fotobuch Hardcover
+                    - generic [ref=e196]: Roadtrip
+                - listitem [ref=e197] [cursor=pointer]:
+                  - link "Big Frame Fotobuch Hardcover Big Frame" [ref=e198]:
+                    - /url: https://www.kartenmacherei.de/fotobuch-hardcover-big-frame.html?format=F563&color=C56
+                    - img "Big Frame" [ref=e199]
+                    - generic [ref=e200]: Fotobuch Hardcover
+                    - generic [ref=e201]: Big Frame
+                - listitem [ref=e202] [cursor=pointer]:
+                  - link "Memories Fotobuch Hardcover Memories" [ref=e203]:
+                    - /url: https://www.kartenmacherei.de/fotobuch-hardcover-memories.html
+                    - img "Memories" [ref=e204]
+                    - generic [ref=e205]: Fotobuch Hardcover
+                    - generic [ref=e206]: Memories
+                - listitem [ref=e207] [cursor=pointer]:
+                  - link "Tierchen Trio Fotobuch Hardcover Tierchen Trio" [ref=e208]:
+                    - /url: https://www.kartenmacherei.de/fotobuch-hardcover-tierchen-trio.html
+                    - img "Tierchen Trio" [ref=e209]
+                    - generic [ref=e210]: Fotobuch Hardcover
+                    - generic [ref=e211]: Tierchen Trio
+                - listitem [ref=e212] [cursor=pointer]:
+                  - link "Bildertrio Fotobuch Hardcover Bildertrio" [ref=e213]:
+                    - /url: https://www.kartenmacherei.de/fotobuch-hardcover-bildertrio.html?format=F560&color=C54
+                    - img "Bildertrio" [ref=e214]
+                    - generic [ref=e215]: Fotobuch Hardcover
+                    - generic [ref=e216]: Bildertrio
+          - article [ref=e219]:
+            - heading "Mehr über unsere Hardcover Fotobücher" [level=1] [ref=e220]
+            - heading [level=2]:
+              - paragraph
+          - article [ref=e222]:
+            - img "Robust und langlebig" [ref=e224]
+            - generic [ref=e225]:
+              - generic [ref=e226]: Robust und langlebig
+              - paragraph [ref=e228]: Der perfekte, langlebige Bucheinband, der der Zeit standhält und regelmäßig von Familie, Freunden und Kindern durchgeblättert werden kann! Für das Extra an Stabilität werden unsere Hardcover mit Kapitalband genäht, so dass sie zu einem richtigen Buch werden.
+          - article [ref=e230]:
+            - img "Formate" [ref=e232]
+            - generic [ref=e233]:
+              - generic [ref=e234]: Eine große Auswahl an Formaten
+              - paragraph [ref=e236]: Quadratisch, hochkant oder quer. Groß, mittel oder klein. Unsere Vielzahl an Größen und Formaten bietet Ihnen unendliche Möglichkeiten, um Ihre ganz persönliche Fotobuchsammlung zu gestalten.
+          - article [ref=e238]:
+            - img "Papier" [ref=e240]
+            - generic [ref=e241]:
+              - generic [ref=e242]: Hochwertige Papiersorten
+              - paragraph [ref=e244]: "Unser Team hat drei Papiersorten sorgfältig ausgewählt, um die beste Druckqualität für Ihr Fotobuch zu gewährleisten: glattes Mattpapier, strukturiertes Elfenbeinpapier oder satiniertes Fotopapier."
+          - article [ref=e246]:
+            - 'img "Neu: Unsere Geschenkbox" [ref=e248]'
+            - generic [ref=e249]:
+              - generic [ref=e250]: "Neu: Unsere Geschenkbox"
+              - generic [ref=e251]:
+                - paragraph [ref=e252]: Ob als Geschenk oder zur Aufbewahrung – die Geschenkbox vereint schlichte Eleganz mit praktischen Details. Edles Kraftpapier und ein geprägter Goldfolien-Schriftzug auf dem Deckel verleihen ihr eine besondere Note. Innen sorgt ein Stoffband für einfaches Entnehmen des Fotobuchs.
+                - paragraph [ref=e253]: Die Box passt perfekt zu unseren Hardcover Fotobüchern in Großformat und bewahrt Ihre Erinnerungen sicher und stilvoll auf.
+        - article [ref=e256]:
+          - generic [ref=e257]:
+            - paragraph [ref=e258]: Auf einen Blick
+            - generic [ref=e259]:
+              - heading "Beschreibung" [level=2] [ref=e260]
+              - paragraph [ref=e261]: Schaffen Sie einzigartige Erinnerungen – unser Fotobuch "Memories" besticht durch sein modernes Design im Magazin-Look.
+            - generic [ref=e262]:
+              - heading "Produktdetails" [level=2] [ref=e263]
+              - generic [ref=e264]:
+                - term [ref=e265]: "Format:"
+                - definition [ref=e266]: großes Hochformat
+                - term [ref=e267]: "Details:"
+                - definition [ref=e268]: 22 x 28,6 cm
+                - term [ref=e269]: "Farbe:"
+                - definition [ref=e270]: weiß
+    - generic [ref=e272]:
+      - generic [ref=e273]:
+        - generic [ref=e274]:
+          - generic [ref=e275]: 4.9/5
+          - generic [ref=e276]: aus 171754 Bewertungen
+        - link "Alle Bewertungen lesen" [ref=e277] [cursor=pointer]:
+          - /url: https://www.kartenmacherei.de/kundenmeinungen/
+      - generic [ref=e279]:
+        - generic [ref=e280]:
+          - generic [ref=e281]:
+            - list [ref=e282]:
+              - listitem [ref=e283]
+              - listitem [ref=e284]
+              - listitem [ref=e285]
+              - listitem [ref=e286]
+              - listitem [ref=e287]
+            - emphasis [ref=e288]: 17.12.2025
+          - paragraph [ref=e289]: Haben kurzfristig (da die Fotos vom Fotografen so lange gebraucht haben) Weihnachtskarten bestellt. Online...
+        - generic [ref=e290]:
+          - generic [ref=e291]:
+            - list [ref=e292]:
+              - listitem [ref=e293]
+              - listitem [ref=e294]
+              - listitem [ref=e295]
+              - listitem [ref=e296]
+              - listitem [ref=e297]
+            - emphasis [ref=e298]: 16.12.2025
+          - paragraph [ref=e299]: Für die &quot;kartenmacherei&quot; habe ich mich entschieden, weil sie die besten Bewertungen haben. Ich...
+    - contentinfo [ref=e300]:
+      - generic [ref=e301]:
+        - strong [ref=e302]:
+          - link "die kartenmacherei GmbH" [ref=e303] [cursor=pointer]:
+            - /url: https://www.kartenmacherei.de/
+        - generic [ref=e304]:
+          - generic [ref=e305]:
+            - generic [ref=e306]: Über uns
+            - list [ref=e307]:
+              - listitem [ref=e308]:
+                - link "Warum wir anders sind" [ref=e309] [cursor=pointer]:
+                  - /url: https://www.kartenmacherei.de/wir_sind_anders/
+              - listitem [ref=e310]:
+                - generic [ref=e311] [cursor=pointer]: Fragen & Antworten
+              - listitem [ref=e312]:
+                - link "Fototipps" [ref=e313] [cursor=pointer]:
+                  - /url: https://faq.kartenmacherei.de/de/articles/1443-unsere-tipps-fuer-schoene-fotos
+              - listitem [ref=e314]:
+                - link "Karriere" [ref=e315] [cursor=pointer]:
+                  - /url: https://www.celebrate.company/kartenmacherei
+              - listitem [ref=e316]:
+                - link "Partnerprogramm" [ref=e317] [cursor=pointer]:
+                  - /url: https://www.kartenmacherei.de/partnerprogramm/
+              - listitem [ref=e318]:
+                - link "Pressekontakt" [ref=e319] [cursor=pointer]:
+                  - /url: https://www.kartenmacherei.de/presse/
+              - listitem [ref=e320]:
+                - link "Fotografen Aktion" [ref=e321] [cursor=pointer]:
+                  - /url: https://www.kartenmacherei.de/fotografen/
+          - generic [ref=e322]:
+            - generic [ref=e323]: Hilfe & Information
+            - list [ref=e324]:
+              - listitem [ref=e325]:
+                - generic [ref=e326] [cursor=pointer]: Bestellstatus
+              - listitem [ref=e327]:
+                - link "Lieferung" [ref=e328] [cursor=pointer]:
+                  - /url: https://faq.kartenmacherei.de/de/articles/676-wie-lang-sind-die-lieferzeiten
+              - listitem [ref=e329]:
+                - link "Kartenmacherei Bewertungen" [ref=e330] [cursor=pointer]:
+                  - /url: https://www.ekomi.de/bewertungen-die-kartenmacherei.html
+          - generic [ref=e331]:
+            - generic [ref=e332]: Land
+            - list [ref=e333]:
+              - listitem [ref=e334]:
+                - link "Österreich" [ref=e335] [cursor=pointer]:
+                  - /url: https://www.kartenmacherei.at
+              - listitem [ref=e336]:
+                - link "Schweiz" [ref=e337] [cursor=pointer]:
+                  - /url: https://www.kartenmacherei.ch
+              - listitem [ref=e338]:
+                - link "Frankreich" [ref=e339] [cursor=pointer]:
+                  - /url: https://www.faireparterie.fr/
+        - generic [ref=e341]:
+          - generic [ref=e342]:
+            - generic [ref=e343]: Unsere Bezahlarten
+            - list [ref=e344]:
+              - listitem [ref=e345]: visa
+              - listitem [ref=e346]: mastercard
+              - listitem [ref=e347]: paypal
+              - listitem [ref=e348]: auf Rechnung
+              - listitem [ref=e349]: SOFORT
+              - listitem [ref=e350]: ssl
+          - generic [ref=e351]:
+            - generic [ref=e352]: Mehr Inspiration
+            - list [ref=e353]:
+              - listitem [ref=e354]:
+                - link "facebook":
+                  - /url: https://www.facebook.com/kartenmacherei/
+              - listitem [ref=e355]:
+                - link "instagram":
+                  - /url: https://www.instagram.com/kartenmacherei/
+              - listitem [ref=e356]:
+                - link "pinterest":
+                  - /url: https://www.pinterest.com/kartenmacherei/
+              - listitem [ref=e357]:
+                - link "xing":
+                  - /url: https://www.xing.com/companies/diekartenmachereigmbh
+              - listitem [ref=e358]:
+                - link "linkedin":
+                  - /url: https://www.linkedin.com/company/die-kartenmacherei
+              - listitem [ref=e359]:
+                - link "magazin":
+                  - /url: https://www.kartenmacherei.de/magazin/
+    - generic [ref=e361]:
+      - generic [ref=e362]: 2026 © Kartenmacherei. All rights reserved.
+      - list [ref=e363]:
+        - listitem [ref=e364]:
+          - link "AGB" [ref=e365] [cursor=pointer]:
+            - /url: https://www.kartenmacherei.de/agb/
+        - listitem [ref=e366]:
+          - link "Datenschutz" [ref=e367] [cursor=pointer]:
+            - /url: https://www.kartenmacherei.de/datenschutz/
+        - listitem [ref=e368]:
+          - button "Cookie-Einstellungen" [ref=e369] [cursor=pointer]
+        - listitem [ref=e370]:
+          - link "Impressum" [ref=e371] [cursor=pointer]:
+            - /url: https://www.kartenmacherei.de/impressum/
+  - generic:
+    - link:
+      - /url: "#"
+  - iframe [ref=e372]:
+    - button "Open chat" [ref=f24e2] [cursor=pointer]:
+      - img [ref=f24e4]
+```

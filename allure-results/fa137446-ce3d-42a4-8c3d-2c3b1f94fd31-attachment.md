@@ -1,0 +1,196 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - region
+  - generic [ref=e3]:
+    - link "Skip to content" [ref=e4] [cursor=pointer]:
+      - /url: "#start-of-content"
+    - banner "Global Navigation Menu" [ref=e8]:
+      - generic [ref=e9]:
+        - generic [ref=e10]:
+          - button "Open menu" [ref=e12] [cursor=pointer]:
+            - img [ref=e13]
+          - link "Homepage (g then d)" [ref=e15] [cursor=pointer]:
+            - /url: https://github.com/
+            - img [ref=e16]
+        - generic [ref=e18]:
+          - navigation "Breadcrumbs" [ref=e19]:
+            - list [ref=e20]:
+              - listitem [ref=e21]:
+                - link "Dashboard" [ref=e22] [cursor=pointer]:
+                  - /url: https://github.com/
+                  - generic [ref=e23]: Dashboard
+          - button "Search or jump to…" [ref=e26] [cursor=pointer]:
+            - generic [ref=e27]:
+              - generic:
+                - img
+              - generic [ref=e28]:
+                - generic:
+                  - text: Type
+                  - generic: /
+                  - text: to search
+        - generic [ref=e29]:
+          - generic [ref=e30]:
+            - generic [ref=e32]:
+              - link "Chat with Copilot" [ref=e34] [cursor=pointer]:
+                - /url: /copilot
+                - img [ref=e35]
+              - button "Open Copilot…" [ref=e39] [cursor=pointer]:
+                - generic:
+                  - img
+            - button "Create new..." [ref=e41] [cursor=pointer]:
+              - generic [ref=e42]:
+                - generic:
+                  - img
+              - generic:
+                - img
+            - link "Issues (g then i)" [ref=e43] [cursor=pointer]:
+              - /url: https://github.com/issues
+              - img [ref=e44]
+            - link "Pull requests (g then p)" [ref=e47] [cursor=pointer]:
+              - /url: https://github.com/pulls
+              - img [ref=e48]
+            - link "Repositories" [ref=e50] [cursor=pointer]:
+              - /url: https://github.com/repos
+              - img [ref=e51]
+          - link "You have no unread notifications (g then n)" [ref=e53] [cursor=pointer]:
+            - /url: /notifications
+            - img [ref=e54]
+          - button "Open user navigation menu" [ref=e57] [cursor=pointer]:
+            - img "User avatar" [ref=e58]
+  - generic [ref=e62]:
+    - complementary "Account" [ref=e63]
+    - generic [ref=e70]:
+      - generic [ref=e71]:
+        - main [ref=e72]:
+          - generic [ref=e74]:
+            - heading "Dashboard" [level=1] [ref=e75]
+            - heading "Home" [level=2] [ref=e77]
+            - generic [ref=e78]:
+              - generic [ref=e82]:
+                - generic [ref=e86]:
+                  - textbox "Ask anything" [ref=e89]
+                  - generic [ref=e90]:
+                    - button "Ask" [ref=e93] [cursor=pointer]:
+                      - generic [ref=e94]:
+                        - generic:
+                          - img
+                        - generic [ref=e95]: Ask
+                      - generic:
+                        - img
+                    - button "Add repositories, files, and spaces" [ref=e97] [cursor=pointer]:
+                      - img [ref=e98]
+                    - button "Send now (enter)" [ref=e102] [cursor=pointer]:
+                      - img [ref=e103]
+                - heading "Chat Commands" [level=2] [ref=e105]
+                - list [ref=e107]:
+                  - listitem [ref=e108]:
+                    - button "Task" [ref=e109] [cursor=pointer]:
+                      - img [ref=e110]
+                      - generic [ref=e113]: Task
+                  - listitem [ref=e114]:
+                    - button "Create issue" [ref=e115] [cursor=pointer]:
+                      - img [ref=e116]
+                      - generic [ref=e118]: Create issue
+                  - listitem [ref=e119]:
+                    - button "Write code" [ref=e120] [cursor=pointer]:
+                      - img [ref=e123]
+                      - generic [ref=e125]:
+                        - text: Write code
+                        - img [ref=e127]
+                  - listitem [ref=e129]:
+                    - button "Git" [ref=e130] [cursor=pointer]:
+                      - img [ref=e133]
+                      - generic [ref=e135]:
+                        - text: Git
+                        - img [ref=e137]
+                  - listitem [ref=e139]:
+                    - button "Pull requests" [ref=e140] [cursor=pointer]:
+                      - img [ref=e143]
+                      - generic [ref=e145]:
+                        - text: Pull requests
+                        - img [ref=e147]
+              - generic [ref=e149]:
+                - generic [ref=e150]:
+                  - heading "Feed" [level=2] [ref=e151]
+                  - group [ref=e154]:
+                    - button "Filter" [ref=e155] [cursor=pointer]:
+                      - img [ref=e156]
+                      - text: Filter
+                - generic [ref=e163]:
+                  - heading "Uh oh!" [level=3] [ref=e164]
+                  - paragraph
+                  - paragraph [ref=e165]:
+                    - text: There was an error in loading the activity feed.
+                    - link "Reload this page" [ref=e166] [cursor=pointer]:
+                      - /url: /
+                    - text: .
+                  - paragraph
+        - contentinfo [ref=e167]:
+          - heading "Footer" [level=2] [ref=e168]
+          - generic [ref=e169]:
+            - generic [ref=e170]:
+              - link "GitHub Homepage" [ref=e171] [cursor=pointer]:
+                - /url: https://github.com
+                - img [ref=e172]
+              - generic [ref=e174]: © 2026 GitHub, Inc.
+            - navigation "Footer" [ref=e175]:
+              - heading "Footer navigation" [level=3] [ref=e176]
+              - list "Footer navigation" [ref=e177]:
+                - listitem [ref=e178]:
+                  - link "Terms" [ref=e179] [cursor=pointer]:
+                    - /url: https://docs.github.com/site-policy/github-terms/github-terms-of-service
+                - listitem [ref=e180]:
+                  - link "Privacy" [ref=e181] [cursor=pointer]:
+                    - /url: https://docs.github.com/site-policy/privacy-policies/github-privacy-statement
+                - listitem [ref=e182]:
+                  - link "Security" [ref=e183] [cursor=pointer]:
+                    - /url: https://github.com/security
+                - listitem [ref=e184]:
+                  - link "Status" [ref=e185] [cursor=pointer]:
+                    - /url: https://www.githubstatus.com/
+                - listitem [ref=e186]:
+                  - link "Community" [ref=e187] [cursor=pointer]:
+                    - /url: https://github.community/
+                - listitem [ref=e188]:
+                  - link "Docs" [ref=e189] [cursor=pointer]:
+                    - /url: https://docs.github.com/
+                - listitem [ref=e190]:
+                  - link "Contact" [ref=e191] [cursor=pointer]:
+                    - /url: https://support.github.com?tags=dotcom-footer
+                - listitem [ref=e192]:
+                  - button "Manage cookies" [ref=e194] [cursor=pointer]
+                - listitem [ref=e195]:
+                  - button "Do not share my personal information" [ref=e197] [cursor=pointer]
+      - complementary "Explore" [ref=e198]:
+        - generic [ref=e199]:
+          - heading "Latest from our changelog" [level=2] [ref=e200]
+          - list [ref=e201]:
+            - listitem [ref=e202]:
+              - img [ref=e204]
+              - generic [ref=e206]:
+                - generic [ref=e207]: Jan 30, 20263 days ago
+                - link "Docker and Docker Compose version upgrades on hosted runners" [ref=e208] [cursor=pointer]:
+                  - /url: https://github.blog/changelog/2026-01-30-docker-and-docker-compose-version-upgrades-on-hosted-runners
+            - listitem [ref=e209]:
+              - img [ref=e211]
+              - generic [ref=e213]:
+                - generic [ref=e214]: Jan 30, 20264 days ago
+                - link "Codespaces is now in public preview for GitHub Enterprise with data residency" [ref=e215] [cursor=pointer]:
+                  - /url: https://github.blog/changelog/2026-01-29-codespaces-is-now-in-public-preview-for-github-enterprise-with-data-residency
+            - listitem [ref=e216]:
+              - img [ref=e218]
+              - generic [ref=e220]:
+                - generic [ref=e221]: Jan 30, 20264 days ago
+                - link "CodeQL 2.24.0 adds Swift 6.2 and .NET 10 support, and improves file handling for minified JavaScript" [ref=e222] [cursor=pointer]:
+                  - /url: https://github.blog/changelog/2026-01-29-codeql-2-24-0-adds-swift-6-2-support-net-10-compatibility-and-file-handling-for-minified-javascript
+            - listitem [ref=e223]:
+              - img [ref=e225]
+              - generic [ref=e227]:
+                - generic [ref=e228]: Jan 29, 20264 days ago
+                - link "Copilot metrics in GitHub Enterprise Cloud with data residency in public preview" [ref=e229] [cursor=pointer]:
+                  - /url: https://github.blog/changelog/2026-01-29-copilot-metrics-in-github-enterprise-cloud-with-data-residency-in-public-preview
+          - link "View changelog →" [ref=e231] [cursor=pointer]:
+            - /url: https://github.blog/changelog
+```

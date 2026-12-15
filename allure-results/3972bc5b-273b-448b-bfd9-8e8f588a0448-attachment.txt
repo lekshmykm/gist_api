@@ -1,0 +1,5 @@
+Logout skipped: locator.click: Test ended.
+Call log:
+  - waiting for locator('button[aria-label="View profile and more"]')
+
+    at Object.loginPage (/Users/arunprakash/gistautomation_playwright/src/utils/fixtures.ts:35:82)
